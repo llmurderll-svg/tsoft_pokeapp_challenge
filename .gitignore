@@ -2,6 +2,10 @@
 
 # dependencies
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
 # Expo
 .expo/
@@ -22,19 +26,32 @@ expo-env.d.ts
 .metro-health-check*
 
 # debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
+*.log
+.eslintcache
+.cache/
+.turbo/
+test-results/
 
 # macOS
 .DS_Store
+._*
 *.pem
 
 # local env files
-.env*.local
+.env
+.env.*
+!.env.example
+
+# IDE and editor files
+.idea/
+*.iml
+*.swp
+*.swo
+.vscode/*.code-workspace
 
 # typescript
 *.tsbuildinfo
+coverage/
 
 example
 
